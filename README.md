@@ -10,7 +10,7 @@ Building modern, responsive and engaging web experiences.
 </p>
 
 <p align="center">
-  <a href="https://my-portfolio-nu-blue-78.vercel.app/">
+  <a href="https://warish-ali-portfolio.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
   <a href="https://www.linkedin.com/in/md-warish-ali-681907274/">
@@ -36,6 +36,7 @@ Building modern, responsive and engaging web experiences.
 
 | Project | Repository |
 |---|---|
+| Portfolio | [View Portfolio](https://warish-ali-portfolio.vercel.app/) |
 | Atlas Trainer | [View Project](https://github.com/mdwarishali/atlas-trainer) |
 | The Bharat Files | [View Project](https://github.com/mdwarishali/the-bharat-files) |
 | ZeeroGapIQ | [View Project](https://github.com/mdwarishali/zeerogapIQ) |
